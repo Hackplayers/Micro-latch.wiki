@@ -1,5 +1,5 @@
 # Welcome to the Micro-latch wiki!
-
+![](https://4.bp.blogspot.com/-s6ZtHRRiD_4/WJMDVX2qJsI/AAAAAAAAC3c/MKID0uEQdUUsyDIfjuTYGteEPnSuxLVUACLcB/s1600/micro-latch.jpeg)
 # COMO INSTALAR:
 
 En primer lugar tenemos que flasear el ESP8266 con la version firmware que adjunta el proyecto,
