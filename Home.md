@@ -3,11 +3,13 @@
 # COMO INSTALAR:
 
 En primer lugar tenemos que flasear el ESP8266 con la version firmware que adjunta el proyecto,
-### ** ATENCION!!!** de otro modo puede no funcionar, esta version de NODEMCU esta compilada unica y exclusivamente para hacer andar a MICROLATCH.
+###** ATENCION!!!**
+ de otro modo puede no funcionar, esta version de NODEMCU esta compilada unica y exclusivamente para hacer andar a MICROLATCH.
 
 ## Esptool.py
 
 Una utilidad basada en Python, de código abierto, independiente de la plataforma, para comunicarse con el cargador de arranque ROM en Espressif ESP8266. 
+![](http://thumbs.subefotos.com/9ff1cd3c3d8607ed13fcb3a24f07a7ebo.jpg)
 
 Fuente: https://github.com/espressif/esptool
 
