@@ -10,6 +10,7 @@ En primer lugar tenemos que flasear el ESP8266 con la version firmware que adjun
 
 Una utilidad basada en Python, de código abierto, independiente de la plataforma, para comunicarse con el cargador de arranque ROM en Espressif ESP8266. 
 ![](http://fotos.subefotos.com/9ff1cd3c3d8607ed13fcb3a24f07a7ebo.png)
+![](https://techtutorialsx.files.wordpress.com/2016/02/esp01.png?w=419&h=232)
 
 Plataformas compatibles: OS X, Linux, Windows, cualquier cosa que ejecute Python
 
