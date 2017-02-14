@@ -35,6 +35,8 @@ AHORA  subiremos los archivos, init.lua , estado.lua , gifi.lua , main.lua , par
 ![](http://fotos.subefotos.com/607943b418177a7bef20928807419be8o.png)
 
 Para arrancar ESPlorer dirigete a su carpeta y teclea java -jar ESPlorer.jar
+para subir archivos pulse upload
+una vez subidos reinicie el dispositivo.
 
 Source: https://github.com/4refr0nt/ESPlorer
 
