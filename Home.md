@@ -49,6 +49,10 @@ Dirijase a la pagina de latch [LATCH](https://latch.elevenpaths.com/www/) abrase
 
 Una vez pareado el ESP8266-01 DIVIERTASE!!!!
 
-[video pareado](https://www.youtube.com/watch?v=KuHQX6tyqis)
-[video control led](https://www.youtube.com/watch?v=jRPnyPBGrbk)
-[video control rele](https://www.youtube.com/watch?v=KuHQX6tyqis)
+[video pareado](https://www.youtube.com/watch?v=jRPnyPBGrbk)
+
+[video control led](https://www.youtube.com/watch?v=_D8ihMxYxbE)
+
+[video control rele](https://www.youtube.com/watch?v=KuHQX6tyqis&t=27s)
+
+MAS INFO:http://www.hackplayers.com/search/?q=micro-latch
