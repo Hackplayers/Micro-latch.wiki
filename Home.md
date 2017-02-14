@@ -44,5 +44,5 @@ Supported platforms: OS X, Linux, Windows, anything that runs Java
 
 ## PAREADO
 
-Dirijase a la pagina de latch [LATCH](https://latch.elevenpaths.com/www/) abrase una cuenta de desarrollador , de de alta una nueva ap y paree el dispositivo:
+Dirijase a la pagina de latch [LATCH](https://latch.elevenpaths.com/www/) abrase una cuenta de desarrollador , de de alta una nueva App y descarge la APP de LATCH en su smartphone y dispongase a parear la app creada.
 ![](https://4.bp.blogspot.com/-OMYOqyra7UQ/WKJaq0ndTLI/AAAAAAAAC6E/3wJ0nnOLfNY92gNoTXbWNscOE29mesLbQCLcB/s1600/use.png)
