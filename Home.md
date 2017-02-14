@@ -49,5 +49,6 @@ Dirijase a la pagina de latch [LATCH](https://latch.elevenpaths.com/www/) abrase
 
 Una vez pareado el ESP8266-01 DIVIERTASE!!!!
 
-https://www.youtube.com/watch?v=KuHQX6tyqis
-https://www.youtube.com/watch?v=jRPnyPBGrbk
+[video pareado](https://www.youtube.com/watch?v=KuHQX6tyqis)
+[video control led](https://www.youtube.com/watch?v=jRPnyPBGrbk)
+[video control rele](https://www.youtube.com/watch?v=KuHQX6tyqis)
