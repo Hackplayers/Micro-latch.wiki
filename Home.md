@@ -20,5 +20,5 @@ Ejecute el siguiente comando para flashearel binario incluido en el proyecto.
 
 ### python esptool.py --port /dev/ttyUSB0  write_flash 0x00000 nodemcu012507master13m.bin
 
-Una vez Flasheado el dispositivo subiremos los archivos, ### init.lua , estado.lua , gifi.lua , main.lua , pareado.lua, preparadata.lua ,servidor.lua, a nuestro dispositgivo con la ayuda de 
+Una vez Flasheado el dispositivo subiremos los archivos, init.lua , estado.lua , gifi.lua , main.lua , pareado.lua, preparadata.lua ,servidor.lua, a nuestro dispositgivo con la ayuda de 
 
