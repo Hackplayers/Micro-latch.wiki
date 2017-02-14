@@ -32,6 +32,7 @@ Una vez descargado los archivos del proyecto editaremos el archivo gifi.lua camb
 ## SUBIDA DE ARCHIVOS:
 
 AHORA  subiremos los archivos, init.lua , estado.lua , gifi.lua , main.lua , pareado.lua, preparadata.lua ,servidor.lua, a nuestro dispositgivo con la ayuda de ESPlorer
+![](http://fotos.subefotos.com/607943b418177a7bef20928807419be8o.png)
 
 Para arrancar ESPlorer dirigete a su carpeta y teclea java -jar ESPlorer.jar
 
