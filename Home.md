@@ -24,5 +24,14 @@ Ejecute el siguiente comando para flashearel binario incluido en el proyecto.
 ## CONFIGURACION WIFI:
 Una vez descargado los archivos del proyecto editaremos el archivo gifi.lua cambiando los parametros de nuestra red.
 
-Una vez Flasheado el dispositivo subiremos los archivos, init.lua , estado.lua , gifi.lua , main.lua , pareado.lua, preparadata.lua ,servidor.lua, a nuestro dispositgivo con la ayuda de 
+
+    station_cfg.ssid="NUESTRO ESSID"
+    station_cfg.pwd="NUESTRO PASSWORD"
+    wifi.sta.setip({ip="192.168.1.149",netmask="255.255.255.0",gateway="192.168.1.1"}) --NUESTRA CONFIGURACION IP
+   
+
+
+AHORA  subiremos los archivos, init.lua , estado.lua , gifi.lua , main.lua , pareado.lua, preparadata.lua ,servidor.lua, a nuestro dispositgivo con la ayuda de 
+
+## PAREADO
 
