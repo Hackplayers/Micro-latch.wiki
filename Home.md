@@ -46,3 +46,8 @@ Supported platforms: OS X, Linux, Windows, anything that runs Java
 
 Dirijase a la pagina de latch [LATCH](https://latch.elevenpaths.com/www/) abrase una cuenta de desarrollador , de de alta una nueva App y descarge la APP de LATCH en su smartphone y dispongase a parear la app creada.
 ![](https://4.bp.blogspot.com/-OMYOqyra7UQ/WKJaq0ndTLI/AAAAAAAAC6E/3wJ0nnOLfNY92gNoTXbWNscOE29mesLbQCLcB/s1600/use.png)
+
+Una vez pareado el ESP8266-01 DIVIERTASE!!!!
+
+https://www.youtube.com/watch?v=KuHQX6tyqis
+https://www.youtube.com/watch?v=jRPnyPBGrbk
