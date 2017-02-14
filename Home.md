@@ -29,9 +29,15 @@ Una vez descargado los archivos del proyecto editaremos el archivo gifi.lua camb
     station_cfg.pwd="NUESTRO PASSWORD"
     wifi.sta.setip({ip="192.168.1.149",netmask="255.255.255.0",gateway="192.168.1.1"}) --NUESTRA CONFIGURACION IP
    
+## SUBIDA DE ARCHIVOS:
 
+AHORA  subiremos los archivos, init.lua , estado.lua , gifi.lua , main.lua , pareado.lua, preparadata.lua ,servidor.lua, a nuestro dispositgivo con la ayuda de ESPlorer
 
-AHORA  subiremos los archivos, init.lua , estado.lua , gifi.lua , main.lua , pareado.lua, preparadata.lua ,servidor.lua, a nuestro dispositgivo con la ayuda de 
+Para arrancar ESPlorer dirigete a su carpeta y teclea java -jar ESPlorer.jar
+
+Source: https://github.com/4refr0nt/ESPlorer
+
+Supported platforms: OS X, Linux, Windows, anything that runs Java
 
 ## PAREADO
 
