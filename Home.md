@@ -7,6 +7,7 @@ En primer lugar tenemos que flasear el ESP8266 con la version firmware que adjun
  de otro modo puede no funcionar, esta version de NODEMCU esta compilada unica y exclusivamente para hacer andar a MICROLATCH.
 
 ## Esptool.py
+Source: https://github.com/espressif/esptool
 
 Una utilidad basada en Python, de código abierto, independiente de la plataforma, para comunicarse con el cargador de arranque ROM en Espressif ESP8266. 
 ![](http://fotos.subefotos.com/9ff1cd3c3d8607ed13fcb3a24f07a7ebo.png)
@@ -19,6 +20,9 @@ Ejecutar esptool.py  esptool.py --port <serial-port-of-ESP8266> write_flash -fm 
 Ejecute el siguiente comando para flashearel binario incluido en el proyecto. 
 
 ### python esptool.py --port /dev/ttyUSB0  write_flash 0x00000 nodemcu012507master13m.bin
+
+## CONFIGURACION WIFI:
+Una vez descargado los archivos del proyecto editaremos el archivo gifi.lua cambiando los parametros de nuestra red.
 
 Una vez Flasheado el dispositivo subiremos los archivos, init.lua , estado.lua , gifi.lua , main.lua , pareado.lua, preparadata.lua ,servidor.lua, a nuestro dispositgivo con la ayuda de 
 
